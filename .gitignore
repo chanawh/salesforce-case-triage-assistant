@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+case_details_debug_body.txt
+.DS_Store
+venv/
+.venv/
