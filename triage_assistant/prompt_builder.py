@@ -362,60 +362,9 @@ Always include minimal general health check:
   platformctl status
   platformctl version
   platformctl devices
-  platformctl event events list --limit 50
+  platformctl events list --limit 50
   platformctl alert list
-  platformctl job jobs list
-Then include ONLY the component-relevant commands from:
-Networking / the connection-balancing service:
-  platformctl network interfaces list
-  platformctl network pools list
-  platformctl network subnets list
-  platformctl_for_array -s ifconfig
-  platformctl_for_array -s netstat -rn
-SMB:
-  platformctl smb shares list
-  platformctl smb sessions list
-  platformctl auth status
-  platformctl statistics protocol --protocols=smb1,smb2
-  platformctl_for_array -s smbstatus
-NFS:
-  platformctl nfs exports list
-  platformctl nfs nlm sessions list
-  platformctl statistics protocol --protocols=nfs3,nfs4
-  platformctl_for_array -s showmount -e
-CloudTier / ObjectStore / S3:
-  platformctl cloud pools list
-  platformctl cloud accounts list
-  platformctl cloud jobs list
-  platformctl cloud settings view
-  platformctl s3 settings global view
-  platformctl s3 buckets list
-the replication service:
-  platformctl sync policies list
-  platformctl sync reports list --limit 10
-  platformctl sync jobs list
-  platformctl sync rules list
-Performance:
-  platformctl statistics system --nodes all
-  platformctl statistics workload
-  platformctl statistics drive
-  platformctl statistics query
-  platformctl_for_array -s top -b -n 1
-Hardware:
-  platformctl devices
-  platformctl_hw_status
-  platformctl_for_array -s platformctl_hw_status
-  platformctl event events list --limit 100
-Auth / Identity:
-  platformctl auth status
-  platformctl auth ads list
-  platformctl auth ldap list
-  platformctl_for_array -s klist -ket /etc/krb5.keytab
-Backup / NDMP:
-  platformctl ndmp settings global view
-  platformctl ndmp sessions list
-  platformctl ndmp logs list
-If syntax uncertain: platformctl <command> --help
+  platformctl jobs list
 ───────────────────────────────────────
 10. LOG REVIEW TARGETS
 ───────────────────────────────────────
